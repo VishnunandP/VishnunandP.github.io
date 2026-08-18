@@ -1,0 +1,145 @@
+---
+layout: cv
+title: CV - Vishnu Nand
+---
+
+<!-- Header -->
+<header class="flex flex-col md:flex-row print:flex-row md:items-center print:items-center gap-6 pb-6 border-b border-border-subtle">
+  <div class="flex-1">
+    <h1 class="font-display text-3xl md:text-4xl font-semibold text-text">{{ site.name }}</h1>
+    <p class="text-text-body text-lg mt-1">{{ site.position }}</p>
+  </div>
+
+  <div class="text-sm text-text-body space-y-1 md:text-right print:text-right">
+    <p>
+      <a href="https://github.com/{{ site.github_username }}" class="hover:text-text no-underline">
+        {% include icons/github.html class="w-4 h-4 inline mr-1" %}
+        {{ site.github_username }}
+      </a>
+    </p>
+    <p>
+      <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" class="hover:text-text no-underline">
+        {% include icons/linkedin.html class="w-4 h-4 inline mr-1" %}
+        {{ site.linkedin_username }}
+      </a>
+    </p>
+    <p>
+      <a href="mailto:{{ site.email }}" class="hover:text-text no-underline">
+        {% include icons/envelope.html class="w-4 h-4 inline mr-1" %}
+        {{ site.email }}
+      </a>
+    </p>
+  </div>
+</header>
+
+<p class="text-sm text-text-muted mt-4">
+  Prefer a PDF? <a href="{{ site.cv_url | relative_url }}" target="_blank" rel="noopener">Download it here</a>.
+</p>
+
+<!-- Education -->
+<section class="mt-8">
+  <h2 class="font-display text-2xl font-semibold text-text mb-4">Education</h2>
+  {% for school in site.data.education %}
+  <div class="flex flex-col md:flex-row md:justify-between gap-1 mb-4">
+    <div class="flex-1">
+      <p class="font-semibold">{{ school.name }}</p>
+      <p class="text-text-body text-sm">{{ school.description }}</p>
+    </div>
+    <div class="text-text-muted text-sm md:text-right flex-shrink-0">
+      {{ school.dates }}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+
+<!-- Research Experience -->
+<section class="mt-8">
+  <h2 class="font-display text-2xl font-semibold text-text mb-4">Research Experience</h2>
+  {% for job in site.data.experience %}
+  {% if job.category == "research" %}
+  <div class="mb-5">
+    <div class="flex flex-col md:flex-row md:justify-between gap-1">
+      <div class="flex-1">
+        <p class="font-semibold">{{ job.role }} — {{ job.organization }}</p>
+        <p class="text-text-body text-sm">{{ job.summary }}</p>
+      </div>
+      <div class="text-text-muted text-sm md:text-right flex-shrink-0">
+        {{ job.dates }}<br>
+        {{ job.location }}
+      </div>
+    </div>
+    <ul class="list-disc pl-5 mt-2 space-y-1 text-text-body text-sm">
+      {% for c in job.contributions %}
+      <li>{{ c }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+  {% endfor %}
+</section>
+
+<!-- Industrial Experience -->
+<section class="mt-8">
+  <h2 class="font-display text-2xl font-semibold text-text mb-4">Industrial Experience</h2>
+  {% for job in site.data.experience %}
+  {% if job.category == "industrial" %}
+  <div class="mb-5">
+    <div class="flex flex-col md:flex-row md:justify-between gap-1">
+      <div class="flex-1">
+        <p class="font-semibold">{{ job.role }} — {{ job.organization }}</p>
+        <p class="text-text-body text-sm">{{ job.summary }}</p>
+      </div>
+      <div class="text-text-muted text-sm md:text-right flex-shrink-0">
+        {{ job.dates }}<br>
+        {{ job.location }}
+      </div>
+    </div>
+    <ul class="list-disc pl-5 mt-2 space-y-1 text-text-body text-sm">
+      {% for c in job.contributions %}
+      <li>{{ c }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+  {% endfor %}
+</section>
+
+<!-- Publications -->
+<section class="mt-8">
+  <h2 class="font-display text-2xl font-semibold text-text mb-4">Publications</h2>
+  {% for pub in site.data.publications %}
+  <div class="flex flex-col md:flex-row md:justify-between gap-1 mb-4">
+    <div class="flex-1">
+      <p class="font-semibold">{{ pub.title }}</p>
+      <p class="text-text-body text-sm">{{ pub.authors }}</p>
+      <p class="text-text-muted text-sm">{{ pub.venue }}</p>
+    </div>
+    <div class="text-text-muted text-sm md:text-right flex-shrink-0">
+      {{ pub.status }}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+
+<!-- Products & Projects -->
+<section class="mt-8 print:break-before-page">
+  <h2 class="font-display text-2xl font-semibold text-text mb-4">Products &amp; Projects</h2>
+  {% for item in site.data.products %}
+  <div class="flex flex-col md:flex-row md:justify-between gap-1 mb-4">
+    <div class="flex-1">
+      <p class="font-semibold">{{ item.title }}</p>
+      <p class="text-text-body text-sm">{{ item.description }}</p>
+    </div>
+    <div class="text-text-muted text-sm md:text-right flex-shrink-0">{{ item.dates }}</div>
+  </div>
+  {% endfor %}
+  {% for item in site.data.projects %}
+  <div class="flex flex-col md:flex-row md:justify-between gap-1 mb-4">
+    <div class="flex-1">
+      <p class="font-semibold">{{ item.title }}</p>
+      <p class="text-text-body text-sm">{{ item.description }}</p>
+    </div>
+    <div class="text-text-muted text-sm md:text-right flex-shrink-0">{{ item.dates }}</div>
+  </div>
+  {% endfor %}
+</section>

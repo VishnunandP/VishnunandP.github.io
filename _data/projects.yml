@@ -1,0 +1,49 @@
+- title: Quantum Path Planning Simulator
+  org:
+  dates: "Jun 2025 – Jul 2025"
+  description: >-
+    A dynamic pathfinding engine combining A* search with simulated quantum path sampling for
+    real-time trajectory evaluation. Random Forest models rank paths by entropy, curvature, and
+    obstacle-aware risk, cutting recomputation by up to 80% over time.
+  tags: [Python, NumPy, "scikit-learn", "A*", "Random Forests"]
+  url: "https://github.com/VishnunandP/Quantum-Path-Planning"
+
+- title: Emotion-Driven Response Generation System
+  org:
+  dates: "Aug 2024 – Sep 2024"
+  description: >-
+    A multimodal system pairing CNN-based facial emotion recognition with text sentiment analysis
+    to drive empathetic dialogue, fine-tuned on the Empathetic Dialogues dataset with a real-time
+    Gradio interface for webcam + text input.
+  tags: [PyTorch, Transformers, OpenCV, Gradio]
+  url: "https://github.com/VishnunandP/Sentience-eval"
+
+- title: Programmatic CAD Model Symmetry Analyzer
+  org:
+  dates: "Jun 2025 – Jul 2025"
+  description: >-
+    A geometry-processing pipeline built on OpenCascade to detect dominant symmetry planes in 3D
+    CAD meshes and overlay them onto native TopoDS Shape structures, exporting augmented STEP
+    files for manufacturing inspection.
+  tags: [PythonOCC, OpenCascade, NumPy]
+  url: "https://github.com/VishnunandP/3D-CAD-Symmetry-Analyzer"
+
+- title: Active Vehicular Rear Wing Spoiler Control System
+  org:
+  dates: "Feb 2025 – Mar 2025"
+  description: >-
+    A mechatronic active spoiler that dynamically alters wing angle using IMU and speed sensors.
+    PID control was modeled in MATLAB/Arduino and validated against aerodynamic loading, with
+    servo actuators integrated for prototype deployment.
+  tags: [MATLAB, Arduino, "PID Control"]
+  url:
+
+- title: Mercedes-AMG Petronas F1 Supply Chain Case Study
+  org:
+  dates:
+  description: >-
+    An analysis of supply chain agility and modular production strategies enabling 72-hour
+    design-to-track cycles, mapping supplier integration points against MRP I/II, lean
+    manufacturing, and dynamic priority order principles.
+  tags: ["Operations Strategy", "Just-In-Time", "Vendor Management"]
+  url: "https://youtu.be/3BXf7PHWQNI"

@@ -1,0 +1,154 @@
+---
+layout: default
+title: Vishnu Nand
+---
+
+<!-- Hero Section -->
+<section class="py-12 md:py-16 bg-surface">
+  <div class="max-w-4xl mx-auto px-6">
+    <div class="flex flex-col items-center text-center md:text-left md:flex-row md:items-start gap-8">
+      <!-- Portrait -->
+      <div class="flex-shrink-0">
+        <img src="{{ '/images/portrait.jpg' | relative_url }}"
+             alt="{{ site.name }}"
+             class="w-48 h-48 md:w-56 md:h-56 object-cover rounded-full">
+      </div>
+
+      <!-- Bio -->
+      <div class="flex-1">
+        <h1 class="font-display text-3xl md:text-4xl font-semibold text-text">
+          Hey, I'm {{ site.name }}
+        </h1>
+        <div class="text-text-body mt-4 max-w-prose leading-relaxed prose">
+          {{ site.description | markdownify }}
+        </div>
+
+        <!-- Links -->
+        <div class="flex flex-wrap justify-center md:justify-start gap-4 mt-6">
+          <a href="{{ site.cv_url | relative_url }}" target="_blank" rel="noopener" class="inline-flex items-center text-text-muted hover:text-text font-sans text-sm no-underline">
+            {% include icons/file.html class="w-4 h-4 mr-1.5" %}
+            CV
+          </a>
+
+          <a href="https://scholar.google.com/citations?user={{ site.google_scholar }}" target="_blank" rel="noopener" class="inline-flex items-center text-text-muted hover:text-text font-sans text-sm no-underline">
+            <i class="ai ai-google-scholar mr-1.5"></i>
+            Google Scholar
+          </a>
+
+          <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener" class="inline-flex items-center text-text-muted hover:text-text font-sans text-sm no-underline">
+            {% include icons/github.html class="w-4 h-4 mr-1.5" %}
+            GitHub
+          </a>
+
+          <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener" class="inline-flex items-center text-text-muted hover:text-text font-sans text-sm no-underline">
+            {% include icons/linkedin.html class="w-4 h-4 mr-1.5" %}
+            LinkedIn
+          </a>
+
+          <a href="mailto:{{ site.email }}" class="inline-flex items-center text-text-muted hover:text-text font-sans text-sm no-underline">
+            {% include icons/envelope.html class="w-4 h-4 mr-1.5" %}
+            Email
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience Section -->
+<section id="experience" class="relative py-12 md:py-16">
+  <div class="absolute inset-0 bg-surface-muted" style="mask-image: linear-gradient(to bottom, transparent, black 15%, black 85%, transparent); -webkit-mask-image: linear-gradient(to bottom, transparent, black 15%, black 85%, transparent);"></div>
+  <div class="relative max-w-4xl mx-auto px-6">
+    <h2 class="font-display text-2xl font-semibold text-text mb-1">Experience</h2>
+    <p class="text-text-muted text-sm mb-8">Organizations I've worked and researched with — click a row to expand.</p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-8">
+      <div>
+        <h3 class="font-sans text-xs font-semibold tracking-wide uppercase text-text-subtle mb-3">Research Experience</h3>
+        <div class="space-y-3">
+          {% for job in site.data.experience %}
+            {% if job.category == "research" %}
+              {% include experience-item.html job=job %}
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+      <div>
+        <h3 class="font-sans text-xs font-semibold tracking-wide uppercase text-text-subtle mb-3">Industrial Experience</h3>
+        <div class="space-y-3">
+          {% for job in site.data.experience %}
+            {% if job.category == "industrial" %}
+              {% include experience-item.html job=job %}
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Work Section: Products / Projects / Publications -->
+<section id="work" class="py-12 md:py-16 bg-surface">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="font-display text-2xl font-semibold text-text mb-6">Work</h2>
+
+    <!-- Tabs -->
+    <div class="flex gap-1 border-b border-border-subtle mb-8" role="tablist">
+      <button type="button" class="work-tab-btn active px-4 py-2 text-sm font-sans font-medium border-b-2 -mb-px transition-colors" data-tab="products">
+        Products
+      </button>
+      <button type="button" class="work-tab-btn px-4 py-2 text-sm font-sans font-medium border-b-2 -mb-px transition-colors" data-tab="projects">
+        Projects
+      </button>
+      <button type="button" class="work-tab-btn px-4 py-2 text-sm font-sans font-medium border-b-2 -mb-px transition-colors" data-tab="publications">
+        Publications
+      </button>
+    </div>
+
+    <!-- Products panel -->
+    <div class="work-tab-panel" data-panel="products">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        {% for item in site.data.products %}
+          {% include work-card.html item=item %}
+        {% endfor %}
+      </div>
+    </div>
+
+    <!-- Projects panel -->
+    <div class="work-tab-panel hidden" data-panel="projects">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        {% for item in site.data.projects %}
+          {% include work-card.html item=item %}
+        {% endfor %}
+      </div>
+    </div>
+
+    <!-- Publications panel -->
+    <div class="work-tab-panel hidden" data-panel="publications">
+      <div class="space-y-5 max-w-2xl">
+        {% for pub in site.data.publications %}
+          {% include publication-card.html pub=pub %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .work-tab-btn { color: var(--color-text-muted); border-color: transparent; }
+  .work-tab-btn:hover { color: var(--color-text); }
+  .work-tab-btn.active { color: var(--color-text); border-color: var(--color-text); }
+</style>
+
+<script>
+  document.querySelectorAll('.work-tab-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var tab = btn.dataset.tab;
+      document.querySelectorAll('.work-tab-btn').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+      document.querySelectorAll('.work-tab-panel').forEach(function (p) {
+        p.classList.toggle('hidden', p.dataset.panel !== tab);
+      });
+    });
+  });
+</script>

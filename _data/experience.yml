@@ -1,0 +1,87 @@
+- role: Associate
+  category: industrial
+  organization: "PwC — Advisory, Supply Chain and Operations"
+  summary: Consulting global clients on Supply Chain and Operations, configuring AI-powered enterprise planning platforms like o9 and Kinaxis.
+  dates: "Jul 2026 – Present"
+  location: India
+  contributions:
+    - "Consulting global clients in the Supply Chain and Operations space on process and technology transformation"
+    - "Configuring and implementing AI-powered enterprise planning platforms, including o9 and Kinaxis, tailored to client-specific supply chain needs"
+
+- role: Quantitative Researcher
+  category: research
+  organization: Robert Bosch Centre for Data Science and AI (RBCDSAI), IIT Madras
+  summary: Built an agentic LSTM trading system for the Indian Stock Exchange.
+  dates: "Jul 2025 – Aug 2025"
+  location: IIT Madras, India
+  contributions:
+    - "Developed an agentic stock trading bot for the Indian Stock Exchange using a custom LSTM-based time series forecasting model trained on multivariate financial data"
+    - "Engineered a modular pipeline aggregating technical indicators, fundamental metrics, and news/social sentiment signals, with Nifty index correlation and momentum-based features"
+    - "Backtested the strategy on historical OHLCV data, achieving 70% directional accuracy across multiple market regimes"
+
+- role: Founder's Office Intern (Product and Research Associate)
+  category: industrial
+  organization: Growth Sutra
+  summary: Built an AI-driven B2B proposal generation platform end to end.
+  dates: "Apr 2025 – Jul 2025"
+  location: Gurgaon, India
+  contributions:
+    - "Spearheaded development of an AI-driven, end-to-end B2B business proposal generation platform using Python, Streamlit, and Gemini 2.5, lifting high-quality proposal output by 85%"
+    - "Architected a modular RAG pipeline with LangChain, ChromaDB, and Google AI embeddings for token-safe chunking and real-time context retrieval"
+    - "Automated ICP research workflows with LLM agents across 50+ banks, CA firms, and companies, boosting research throughput by 150% and contributing to a 75% increase in monthly client acquisition"
+    - "Promoted from machine learning intern to Product & Research Associate; led design and deployment of multiple LLM-integrated microservices"
+
+- role: Mechanical Engineering Intern
+  category: industrial
+  organization: Petrofac UAE
+  summary: Techno-budgetary proposal analysis for EPC static equipment projects.
+  dates: "Jun 2024 – Aug 2024"
+  location: Sharjah, UAE
+  contributions:
+    - "Analyzed and documented techno-budgetary proposals for the Rumaitha and Al Nouf EPC projects with the Static Department"
+    - "Conducted cost-estimate scoping and vendor documentation/datasheet reviews for 12+ pressure vessels, heat exchangers, tanks, and dehydration packages"
+    - "Applied ADNOC standards while verifying static equipment design during the pre-FEED stage"
+    - "Led cross-functional reviews with Rotary and HVAC divisions, achieving 100% specification compliance"
+
+- role: Summer Research Intern
+  category: research
+  organization: Harvard University
+  summary: Curated a 1B+ token dataset for generative AI hardware-design research.
+  dates: "Jun 2024 – Aug 2024"
+  location: Boston, USA (Remote)
+  contributions:
+    - "Advanced research in generative AI for hardware design and computer microarchitecture optimization (instruction scheduling, cache behavior, branch prediction)"
+    - "Built Python/Selenium web crawlers to autonomously extract academic papers from the ACM Digital Library and IEEE Xplore"
+    - "Curated a pretraining corpus exceeding 1 billion tokens and labeled 400+ structured tasks within the 'QuArch' architecture dataset"
+
+- role: Undergraduate Student Researcher
+  category: research
+  organization: University of Michigan
+  summary: Trained transformer models to predict Metal-Organic Framework properties.
+  dates: "Jun 2024 – Aug 2024"
+  location: Michigan, USA (Remote)
+  contributions:
+    - "Implemented and fine-tuned transformer-based deep learning models predicting physiochemical properties of Metal-Organic Frameworks (MOFs), including band gap and gas adsorption behavior"
+    - "Aggregated, cleaned, and feature-engineered multi-source datasets (QMOF, CoRE) for gas separation and hydrogen storage applications"
+
+- role: Project Intern
+  category: research
+  organization: Indian Institute of Science (IISc) Bangalore
+  summary: Modeled soot formation in combustion flames against experimental diagnostics.
+  dates: "Jun 2024 – Jul 2024"
+  location: Bangalore, India (Remote)
+  contributions:
+    - "Researched soot particle formation in coflow laminar diffusion flames, focused on emission-control strategies for combustion systems"
+    - "Studied CoFlame computational simulations of ethylene flame structures, predicting soot volume fraction, primary particle size, and flame temperature"
+    - "Validated computational predictions against experimental data from Laser-Induced Incandescence (LII), Two-Color LII, and TLAF diagnostics"
+
+- role: Head of Startup Facilities
+  category: industrial
+  organization: Centre for Innovation and Incubation (CII), NIT Warangal
+  summary: Mentoring 10 startup and product-building teams at the Innovation Garage.
+  dates: "Nov 2023 – Apr 2026"
+  location: Warangal, India
+  contributions:
+    - "Progressed from executive member to Startup Facilities Head, directly mentoring 10 startup and product-building teams across campus"
+    - "Mentees include Lightlike (distributed computing/AI), first place at Eureka! IIT-B — Asia's largest business model competition — and DailyGo, a peer-to-peer student learning platform"
+    - "Brought in external sponsors and organizations such as TinkerLabs to give students a national platform to showcase products and startups"

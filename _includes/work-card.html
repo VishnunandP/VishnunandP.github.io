@@ -1,0 +1,24 @@
+<div class="bg-surface-muted rounded-lg p-5 h-full flex flex-col hover:shadow-sm hover:-translate-y-0.5 transition-all duration-200 ease-out">
+  <div class="flex items-start justify-between gap-3">
+    <h3 class="font-serif font-semibold text-text leading-snug">{{ include.item.title }}</h3>
+    {% if include.item.url %}
+    <a href="{{ include.item.url }}" target="_blank" rel="noopener" class="text-text-subtle hover:text-text flex-shrink-0" aria-label="Open link">
+      {% if include.item.url contains 'github.com' %}
+        {% include icons/github.html class="w-4 h-4" %}
+      {% else %}
+        {% include icons/globe.html class="w-4 h-4" %}
+      {% endif %}
+    </a>
+    {% endif %}
+  </div>
+  {% if include.item.org %}<p class="text-text-muted text-sm mt-0.5">{{ include.item.org }}</p>{% endif %}
+  {% if include.item.dates %}<p class="text-text-subtle text-xs mt-0.5">{{ include.item.dates }}</p>{% endif %}
+  <p class="text-text-body text-sm mt-2 flex-1">{{ include.item.description }}</p>
+  {% if include.item.tags %}
+  <div class="flex flex-wrap gap-1.5 mt-3">
+    {% for t in include.item.tags %}
+    <span class="text-xs font-sans text-text-muted bg-surface px-2 py-0.5 rounded-full border border-border-subtle">{{ t }}</span>
+    {% endfor %}
+  </div>
+  {% endif %}
+</div>

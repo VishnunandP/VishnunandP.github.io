@@ -1,0 +1,48 @@
+# Welcome to Jekyll!
+#
+# This config file is meant for settings that affect your whole blog, values
+# which you are expected to set up once and rarely edit after that. If you find
+# yourself editing this file very often, consider using Jekyll's data files
+# feature for the data you need to update frequently.
+#
+# For technical reasons, this file is *NOT* reloaded automatically when you use
+# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
+
+# Site settings
+# These are used to personalize your site. In the HTML files you'll see them
+# accessed via {{ site.title }}, {{ site.email }}, and so on.
+
+title: Vishnu Nand
+name: Vishnu Nand
+position: "Associate, PwC Advisory — Supply Chain & Operations"
+email: vishnunand.p@gmail.com
+description: |
+  I'm a mechanical engineering alum of NIT Warangal, working as an Associate at PwC's Advisory
+  line of Service, consulting global clients on their Supply Chain and Operations practice. I
+  spend a lot of time studying operations research, optimization, financial modelling and
+  behavioral economics. I have engaged with labs at institutions like Harvard, University of
+  Michigan, IIT Madras and IISc Bangalore across domains spanning Finance, Energy and Material
+  Science, largely driven by applied ML — basically, trying to make high-dimensional decisions a
+  little less scary and a lot more data-grounded. Off the clock, I make films, mentor a few campus
+  startups, and I'm always up for a foamy cup of coffee and a long ramble about robotics,
+  aerospace, physics, or whatever's cool this week.
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://vishnunandp.github.io" # update if you host on a custom domain instead
+
+github_username: VishnunandP
+linkedin_username: vishnunandpillai
+google_scholar: B_MLxWkAAAAJ
+cv_url: "/assets/cv/Vishnunand_Pillai_CV.pdf"
+
+# Build settings
+plugins:
+  - jekyll-feed
+  - jekyll-tailwindcss
+
+defaults:
+  - scope:
+      path: "_posts"
+      type: "posts"
+    values:
+      layout: "post"
+      math: false

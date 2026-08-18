@@ -1,0 +1,31 @@
+- title: AI-Driven Business Proposal Builder
+  org: "Affiliated with Growth Sutra"
+  dates: "Jun 2025 – Jul 2025"
+  description: >-
+    Full-stack proposal automation platform generating customized B2B documents. A modular RAG
+    pipeline (LangChain, Google AI embeddings) feeds a persistent-session Streamlit frontend,
+    cutting manual proposal effort by 80%.
+  tags: [Python, Streamlit, "Gemini 2.5", LangChain, RAG]
+  url:
+
+- title: Manually Actuated Washing Machine
+  org: "NIT Warangal · Design patent in progress"
+  dates: "Aug 2024 – Nov 2024"
+  description: >-
+    A pulley-cable-driven, non-electric washing machine with a perforated drum, led with a
+    5-member team — engineered for higher torque transfer and lower fatigue than pedal systems,
+    with modular 3D-printed parts for low-resource communities.
+  tags: [SolidWorks, "3D Printing", Prototyping]
+  url:
+
+- title: Sahai Voice
+  org: "Smart Access Helper for All of India (SAHAI)"
+  dates:
+  description: >-
+    A multilingual conversational AI system for voice-driven digital form completion and document
+    workflows. An end-to-end multimodal pipeline pairs speech recognition, language
+    interpretation, and form-schema mapping with OCR and computer vision for camera-assisted
+    document capture — converting natural-language responses into structured form fields and
+    orchestrating step-by-step digital processes without manual typing.
+  tags: [Python, "Speech-to-Text", LLMs, OCR, "Computer Vision", "REST APIs", "AI Workflow Orchestration", "Multilingual NLP"]
+  url: "https://github.com/srabhiiii/SAHAI"

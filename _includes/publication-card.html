@@ -1,0 +1,14 @@
+<div class="border-b border-border-subtle pb-5 last:border-0 last:pb-0">
+  <h3 class="font-serif font-semibold text-text">
+    {% if include.pub.url %}
+    <a href="{{ include.pub.url }}" target="_blank" rel="noopener" class="hover:text-text-body">{{ include.pub.title }}</a>
+    {% else %}
+    {{ include.pub.title }}
+    {% endif %}
+  </h3>
+  <p class="text-text-body text-sm mt-1">{{ include.pub.authors }}</p>
+  <p class="text-text-muted text-sm mt-1">
+    {{ include.pub.venue }}
+    <span class="text-text font-semibold ml-2">{{ include.pub.status }}</span>
+  </p>
+</div>
